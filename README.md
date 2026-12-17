@@ -93,7 +93,7 @@ An assessment project demonstrating document ingestion, OCR, AI-based informatio
 - React, TypeScript, OCR, Google Gemini API.
 - Document processing and structured data extraction.
 
-🔗 [Live Demo](https://ai-doc-intelligence-system.vercel.app/)
+🔗 [Live Demo](https://ebs-ledger.onrender.com/)
 
 3. Smart AI Assistant
    Bilingual AI Assistant
